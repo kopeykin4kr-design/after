@@ -1,38 +1,169 @@
 <!doctype html>
+
 <html lang="ru">
+
 <head>
+
 <meta charset="utf-8">
+
 <meta name="viewport" content="width=device-width,initial-scale=1">
+
 <title>AFTER — Become who you were meant to be</title>
+
 <style>
+
 :root{--red:#ff1738;--bg:#070708;--panel:#111113;--muted:#9a9a9f;--line:#29292d}
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 75% 12%,#26090e 0,transparent 32%),var(--bg);color:#f5f5f6;font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif}
+
+*{box-sizing:border-box}
+
+body{margin:0;background:radial-gradient(ellipse at 75% 12%,#26090e 0,transparent 32%),var(--bg);color:#f5f5f6;font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif}
+
 header{display:flex;align-items:center;justify-content:space-between;padding:18px 5%;border-bottom:1px solid #242427;position:sticky;top:0;background:#080809ed;backdrop-filter:blur(12px);z-index:3}
-.logo{font-size:27px;font-weight:950;letter-spacing:2px}.logo b{color:var(--red)}nav{display:flex;gap:22px}nav a{color:#aaa;text-decoration:none;font-size:13px}nav a:hover{color:white}.pill{border:1px solid var(--red);padding:10px 18px;border-radius:30px;color:white;background:transparent}
+
+.logo{font-size:27px;font-weight:950;letter-spacing:2px}.logo b{color:var(--red)}
+
+nav{display:flex;gap:22px}nav a{color:#aaa;text-decoration:none;font-size:13px}nav a:hover{color:white}
+
+.pill{border:1px solid var(--red);padding:10px 18px;border-radius:30px;color:white;background:transparent;cursor:pointer}
+
 .hero{min-height:390px;padding:70px 5% 50px;display:flex;align-items:center;position:relative;overflow:hidden;background:linear-gradient(90deg,#070708 0%,#070708ed 45%,#100407aa 100%),radial-gradient(circle at 80% 45%,#6b0718,transparent 45%)}
+
 .hero:after{content:"A";position:absolute;right:8%;font-size:clamp(220px,38vw,480px);font-weight:1000;color:#ff173812;text-shadow:0 0 70px #ff173822;line-height:1;pointer-events:none}
-.hero-content{max-width:690px;position:relative;z-index:1}.eyebrow{letter-spacing:5px;color:#aaa;font-size:11px}.hero h1{font-size:clamp(42px,7vw,86px);line-height:.98;margin:18px 0;font-weight:950;letter-spacing:-3px}.hero h1 em{font-style:normal;color:var(--red)}.hero p{color:#aaa;letter-spacing:4px;font-size:12px}.cta{margin-top:22px;background:linear-gradient(90deg,#ff1738,#b90022);border:0;color:white;padding:15px 25px;border-radius:9px;font-weight:800;letter-spacing:1px;box-shadow:0 0 28px #ff173833;cursor:pointer}
-main{padding:22px 4%;max-width:1400px;margin:auto}.grid{display:grid;grid-template-columns:1fr 1.25fr 1.2fr;gap:16px}.card{background:linear-gradient(145deg,#151517,#0b0b0c);border:1px solid var(--line);border-radius:16px;padding:20px;box-shadow:0 12px 35px #0005}.card h2{font-size:14px;letter-spacing:1px;margin:0 0 18px}.red{color:var(--red)}.profile{text-align:center}.avatar{width:88px;height:88px;margin:0 auto 12px;border-radius:50%;border:3px solid var(--red);display:grid;place-items:center;background:#1d1013;font-size:34px}.profile h3{margin:5px}.muted{color:var(--muted);font-size:12px}.level{color:var(--red);font-weight:800;margin:7px}.bar{height:9px;background:#29292d;border-radius:20px;overflow:hidden;margin:14px 0 7px}.bar span{display:block;height:100%;width:49%;background:linear-gradient(90deg,#a90020,var(--red));border-radius:20px}.stats{display:flex;justify-content:space-around;margin-top:20px}.stats strong{display:block;font-size:20px}.stats small{color:#999;font-size:11px}.quest{display:flex;align-items:center;gap:12px;padding:13px 0;border-bottom:1px solid #29292d}.quest:last-child{border:0}.quest .ico{font-size:22px}.quest div{flex:1}.quest b{font-size:13px}.quest small{display:block;color:#999;margin-top:4px}.xp{color:var(--red);font-size:12px;font-weight:800}.check{accent-color:var(--red);width:18px;height:18px}.rings{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.ring{border:5px solid #303034;border-top-color:var(--red);border-right-color:var(--red);border-radius:50%;width:58px;height:58px;display:grid;place-items:center;font-size:12px;font-weight:800;margin:auto}.ringlabel{text-align:center;font-size:11px;color:#aaa;margin-top:8px}.lower{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;margin-top:16px}.rank{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid #29292d;font-size:13px}.mentor{background:linear-gradient(135deg,#171719,#24070d);}.quote{font-size:20px;font-weight:750;line-height:1.35}.tag{color:var(--red);font-size:12px;letter-spacing:2px}.footer{padding:35px 5%;display:flex;justify-content:space-between;color:#777;font-size:12px;letter-spacing:2px}
-button:hover{filter:brightness(1.15)}.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#171719;border:1px solid var(--red);padding:14px 20px;border-radius:12px;display:none;z-index:9;box-shadow:0 0 30px #000}
+
+.hero-content{max-width:690px;position:relative;z-index:1}.eyebrow{letter-spacing:5px;color:#aaa;font-size:11px}
+
+.hero h1{font-size:clamp(42px,7vw,86px);line-height:.98;margin:18px 0;font-weight:950;letter-spacing:-3px}
+
+.hero h1 em{font-style:normal;color:var(--red)}.hero p{color:#aaa;letter-spacing:4px;font-size:12px}
+
+.cta{margin-top:22px;background:linear-gradient(90deg,#ff1738,#b90022);border:0;color:white;padding:15px 25px;border-radius:9px;font-weight:800;letter-spacing:1px;box-shadow:0 0 28px #ff173833;cursor:pointer}
+
+main{padding:22px 4%;max-width:1400px;margin:auto}.grid{display:grid;grid-template-columns:1fr 1.25fr 1.2fr;gap:16px}
+
+.card{background:linear-gradient(145deg,#151517,#0b0b0c);border:1px solid var(--line);border-radius:16px;padding:20px;box-shadow:0 12px 35px #0005}
+
+.card h2{font-size:14px;letter-spacing:1px;margin:0 0 18px}.red{color:var(--red)}.profile{text-align:center}
+
+.avatar{width:88px;height:88px;margin:0 auto 12px;border-radius:50%;border:3px solid var(--red);display:grid;place-items:center;background:#1d1013;font-size:34px}
+
+.profile h3{margin:5px}.muted{color:var(--muted);font-size:12px}.level{color:var(--red);font-weight:800;margin:7px}
+
+.bar{height:9px;background:#29292d;border-radius:20px;overflow:hidden;margin:14px 0 7px}.bar span{display:block;height:100%;width:49%;background:linear-gradient(90deg,#a90020,var(--red));border-radius:20px}
+
+.stats{display:flex;justify-content:space-around;margin-top:20px}.stats strong{display:block;font-size:20px}.stats small{color:#999;font-size:11px}
+
+.quest{display:flex;align-items:center;gap:12px;padding:13px 0;border-bottom:1px solid #29292d}.quest:last-child{border:0}.quest .ico{font-size:22px}.quest div{flex:1}.quest b{font-size:13px}.quest small{display:block;color:#999;margin-top:4px}.xp{color:var(--red);font-size:12px;font-weight:800}.check{accent-color:var(--red);width:18px;height:18px}
+
+.rings{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.ring{border:5px solid #303034;border-top-color:var(--red);border-right-color:var(--red);border-radius:50%;width:58px;height:58px;display:grid;place-items:center;font-size:12px;font-weight:800;margin:auto}
+
+.ringlabel{text-align:center;font-size:11px;color:#aaa;margin-top:8px}.lower{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;margin-top:16px}
+
+.rank{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid #29292d;font-size:13px}.mentor{background:linear-gradient(135deg,#171719,#24070d)}
+
+.quote{font-size:20px;font-weight:750;line-height:1.35}.tag{color:var(--red);font-size:12px;letter-spacing:2px}
+
+.footer{padding:35px 5%;display:flex;justify-content:space-between;color:#777;font-size:12px;letter-spacing:2px}
+
+button:hover{filter:brightness(1.15)}.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#171719;border:1px solid var(--red);padding:14px 20px;border-radius:12px;display:none;z-index:19;box-shadow:0 0 30px #000}
+
+.modal-backdrop{position:fixed;inset:0;background:#000c;display:none;align-items:center;justify-content:center;padding:18px;z-index:20}
+
+.modal{width:min(100%,440px);background:#111113;border:1px solid #39393e;border-radius:18px;padding:24px;box-shadow:0 25px 90px #000}
+
+.modal h2{margin:0 0 6px;letter-spacing:2px}.modal p{color:#aaa;font-size:13px}
+
+.field{display:block;margin:14px 0;color:#aaa;font-size:12px}.field input{display:block;width:100%;margin-top:7px;padding:14px;background:#080809;border:1px solid #39393e;border-radius:9px;color:white;font-size:16px}
+
+.modal-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.modal-actions button{flex:1;min-width:125px}
+
+.primary{background:var(--red);border:0;color:#fff;padding:13px;border-radius:9px;font-weight:800}.secondary{background:transparent;border:1px solid #444;color:#eee;padding:13px;border-radius:9px}
+
+.modal-note{min-height:18px;color:#ddd!important}.signed{display:none;color:#bbb;font-size:12px;margin-right:10px}
+
 @media(max-width:850px){nav{display:none}.grid{grid-template-columns:1fr}.lower{grid-template-columns:1fr}.hero{min-height:340px;padding-top:55px}.hero h1{letter-spacing:-1.5px}.rings{max-width:360px}.footer{flex-direction:column;gap:12px}}
+
 </style>
+
 </head>
+
 <body>
-<header><div class="logo"><b>▲</b> AFTER</div><nav><a href="#home">Home</a><a href="#stats">Stats</a><a href="#ranking">Ranking</a><a href="#quests">Quests</a><a href="#mentor">AI Mentor</a></nav><button class="pill" onclick="toast('Вход появится в следующей версии')">◉ Sign In</button></header>
+
+<header><div class="logo"><b>▲</b> AFTER</div><nav><a href="#home">Home</a><a href="#stats">Stats</a><a href="#ranking">Ranking</a><a href="#quests">Quests</a><a href="#mentor">AI Mentor</a></nav><div><span class="signed" id="signedLabel"></span><button class="pill" id="authButton">◉ Sign In / Join</button></div></header>
+
 <section class="hero" id="home"><div class="hero-content"><div class="eyebrow">YOUR NEXT CHAPTER STARTS NOW</div><h1>BECOME WHO<br>YOU WERE <em>MEANT</em><br>TO BE.</h1><p>DISCIPLINE · PROGRESS · FREEDOM</p><button class="cta" onclick="document.querySelector('#quests').scrollIntoView({behavior:'smooth'})">START YOUR JOURNEY →</button></div></section>
-<main><section class="grid">
-<article class="card profile"><div class="avatar">◉</div><h3>AFTER_USER</h3><div class="level">LEVEL 12</div><div class="bar"><span id="xpbar"></span></div><small class="muted"><span id="xp">2,450</span> / 5,000 XP</small><div class="stats"><div><strong>🔥 <span id="streak">7</span></strong><small>DAY STREAK</small></div><div><strong>12.4k</strong><small>TOTAL XP</small></div><div><strong>#247</strong><small>RANK</small></div></div></article>
-<article class="card" id="quests"><h2><span class="red">◎</span> DAILY CHALLENGES <span class="muted" style="float:right">TODAY</span></h2>
-<div class="quest"><span class="ico">🏋️</span><div><b>Complete a workout</b><small>20+ minutes</small></div><span class="xp">+500 XP</span><input class="check" type="checkbox" data-xp="500"></div>
-<div class="quest"><span class="ico">📖</span><div><b>Read 10 pages</b><small>Learn something new</small></div><span class="xp">+300 XP</span><input class="check" type="checkbox" data-xp="300"></div>
-<div class="quest"><span class="ico">💧</span><div><b>Drink 2L of water</b><small>Take care of yourself</small></div><span class="xp">+200 XP</span><input class="check" type="checkbox" data-xp="200"></div><p class="muted">Отмечай задания — XP начисляется автоматически.</p></article>
-<article class="card" id="stats"><h2><span class="red">▮</span> YOUR PROGRESS</h2><div class="rings"><div><div class="ring">78%</div><div class="ringlabel">Fitness</div></div><div><div class="ring">65%</div><div class="ringlabel">Knowledge</div></div><div><div class="ring">72%</div><div class="ringlabel">Health</div></div><div><div class="ring">90%</div><div class="ringlabel">Mindset</div></div></div><div style="margin-top:25px;padding:15px;background:#0a0a0b;border-radius:10px"><span class="tag">YOUR RULE</span><p style="font-weight:800">Small actions.<br>Relentless progress.</p><small class="muted">Show up for yourself, every day.</small></div></article></section>
-<section class="lower"><article class="card" id="ranking"><h2>🏆 RANKING</h2><div class="rank"><span>♛ DisciplineKing</span><b>142.5k XP</b></div><div class="rank"><span>♛ MindsetBro</span><b>129.7k XP</b></div><div class="rank"><span>♛ AfterLegend</span><b>121.3k XP</b></div><div class="rank"><span class="red">You · AFTER_USER</span><b class="red">12.4k XP</b></div></article>
+
+<main>
+
+<section class="grid">
+
+<article class="card profile"><div class="avatar">◉</div><h3 id="profileName">AFTER_USER</h3><div class="level">LEVEL 12</div><div class="bar"><span id="xpbar"></span></div><small class="muted"><span id="xp">2,450</span> / 5,000 XP</small><div class="stats"><div><strong>🔥 <span id="streak">7</span></strong><small>DAY STREAK</small></div><div><strong>12.4k</strong><small>TOTAL XP</small></div><div><strong>#247</strong><small>RANK</small></div></div><p class="muted" id="accountHint">Sign in to identify your account.</p></article>
+
+<article class="card" id="quests"><h2><span class="red">◎</span> DAILY CHALLENGES <span class="muted" style="float:right">TODAY</span></h2><div class="quest"><span class="ico">🏋️</span><div><b>Complete a workout</b><small>20+ minutes</small></div><span class="xp">+500 XP</span><input class="check" type="checkbox" data-xp="500"></div><div class="quest"><span class="ico">📖</span><div><b>Read 10 pages</b><small>Learn something new</small></div><span class="xp">+300 XP</span><input class="check" type="checkbox" data-xp="300"></div><div class="quest"><span class="ico">💧</span><div><b>Drink 2L of water</b><small>Take care of yourself</small></div><span class="xp">+200 XP</span><input class="check" type="checkbox" data-xp="200"></div><p class="muted">Отмечай задания — XP начисляется в этой демо-сессии.</p></article>
+
+<article class="card" id="stats"><h2><span class="red">▮</span> YOUR PROGRESS</h2><div class="rings"><div><div class="ring">78%</div><div class="ringlabel">Fitness</div></div><div><div class="ring">65%</div><div class="ringlabel">Knowledge</div></div><div><div class="ring">72%</div><div class="ringlabel">Health</div></div><div><div class="ring">90%</div><div class="ringlabel">Mindset</div></div></div><div style="margin-top:25px;padding:15px;background:#0a0a0b;border-radius:10px"><span class="tag">YOUR RULE</span><p style="font-weight:800">Small actions.<br>Relentless progress.</p><small class="muted">Show up for yourself, every day.</small></div></article>
+
+</section>
+
+<section class="lower">
+
+<article class="card" id="ranking"><h2>🏆 RANKING</h2><div class="rank"><span>♛ DisciplineKing</span><b>142.5k XP</b></div><div class="rank"><span>♛ MindsetBro</span><b>129.7k XP</b></div><div class="rank"><span>♛ AfterLegend</span><b>121.3k XP</b></div><div class="rank"><span class="red">You · AFTER_USER</span><b class="red">12.4k XP</b></div></article>
+
 <article class="card mentor" id="mentor"><h2>◉ AI MENTOR</h2><div class="quote">“Discipline is not a choice.<br>It’s a lifestyle.”</div><p class="muted">Your journey. Your rules. Your future.</p><button class="pill" onclick="toast('AI Mentor подключим в следующем этапе')">✦ TALK TO MENTOR →</button></article>
-<article class="card"><h2 class="red">THE AFTER LIFESTYLE</h2><p>Set ambitious goals.<br>Track your progress.<br>Unlock achievements.<br>Become your best version.</p><button class="cta" onclick="toast('Добро пожаловать в AFTER. Начни с ежедневных заданий!')">JOIN NOW →</button></article></section></main>
+
+<article class="card"><h2 class="red">THE AFTER LIFESTYLE</h2><p>Set ambitious goals.<br>Track your progress.<br>Unlock achievements.<br>Become your best version.</p><button class="cta" onclick="openAuth()">JOIN NOW →</button></article>
+
+</section>
+
+</main>
+
 <footer class="footer"><div><b style="color:#eee">▲ AFTER</b>　 MORE THAN A WEBSITE. A NEW YOU.</div><div>DISCIPLINE · PROGRESS · FREEDOM</div></footer><div class="toast" id="toast"></div>
+
+<div class="modal-backdrop" id="authBackdrop" role="dialog" aria-modal="true" aria-labelledby="authTitle"><div class="modal"><h2 id="authTitle">AFTER <span class="red">ACCOUNT</span></h2><p id="authIntro">Вход и регистрация по email/паролю или через Google.</p><label class="field">EMAIL<input id="email" type="email" autocomplete="email" placeholder="you@example.com" required></label><label class="field">PASSWORD<input id="password" type="password" autocomplete="current-password" minlength="6" placeholder="At least 6 characters" required></label><div class="modal-actions"><button class="primary" id="signInBtn">SIGN IN</button><button class="primary" id="signUpBtn">CREATE ACCOUNT</button></div><div class="modal-actions"><button class="secondary" id="googleBtn">CONTINUE WITH GOOGLE</button><button class="secondary" id="resetBtn">FORGOT PASSWORD</button><button class="secondary" id="closeBtn">CLOSE</button><button class="secondary" id="signOutBtn" style="display:none">SIGN OUT</button></div><p class="modal-note" id="authMessage" aria-live="polite"></p><p class="muted">Email confirmation may be required. Never share your password or secret API key.</p></div></div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
 <script>
-let total=2450, streak=7;const done=new Set();
-document.querySelectorAll('.check').forEach(c=>c.addEventListener('change',()=>{let n=Number(c.dataset.xp);if(c.checked&&!done.has(c)){total+=n;done.add(c);toast('+'+n+' XP earned. Keep going!')}else if(!c.checked&&done.has(c)){total-=n;done.delete(c)}document.querySelector('#xp').textContent=total.toLocaleString('en-US');document.querySelector('#xpbar').style.width=Math.min(100,total/50)+'%'}));
+
+const SUPABASE_URL = 'https://oiqtuwznxbysjfiddlta.supabase.co';
+
+const SUPABASE_PUBLISHABLE_KEY = 'sb_publishable_zyWort8W7vxkwQfRH3RWEg_FJq6bqz_';
+
+let supabaseClient=null,currentUser=null;
+
+const authBackdrop=document.getElementById('authBackdrop'),authMessage=document.getElementById('authMessage');
+
+function openAuth(){authBackdrop.style.display='flex';authMessage.textContent='';document.getElementById('signOutBtn').style.display=currentUser?'inline-block':'none'}
+
+function closeAuth(){authBackdrop.style.display='none'}
+
+document.getElementById('authButton').addEventListener('click',openAuth);document.getElementById('closeBtn').addEventListener('click',closeAuth);authBackdrop.addEventListener('click',e=>{if(e.target===authBackdrop)closeAuth()});
+
+function configReady(){return SUPABASE_URL.startsWith('https://')&&SUPABASE_PUBLISHABLE_KEY.startsWith('sb_publishable_')&&window.supabase}
+
+function showAuthMessage(msg){authMessage.textContent=msg}
+
+async function signUp(){if(!supabaseClient)return showAuthMessage('Supabase не настроен.');const email=document.getElementById('email').value.trim(),password=document.getElementById('password').value;if(!email||password.length<6)return showAuthMessage('Введите email и пароль минимум из 6 символов.');showAuthMessage('Создаём аккаунт…');const {data,error}=await supabaseClient.auth.signUp({email,password,options:{emailRedirectTo:location.href}});if(error)return showAuthMessage(error.message);if(data.session){showAuthMessage('Аккаунт создан!');closeAuth()}else showAuthMessage('Проверьте почту и подтвердите email, затем войдите.')}
+
+async function signIn(){if(!supabaseClient)return showAuthMessage('Supabase не настроен.');const email=document.getElementById('email').value.trim(),password=document.getElementById('password').value;if(!email||!password)return showAuthMessage('Введите email и пароль.');showAuthMessage('Входим…');const {error}=await supabaseClient.auth.signInWithPassword({email,password});if(error)return showAuthMessage(error.message);showAuthMessage('Успешный вход.');closeAuth()}
+
+async function signInWithGoogle(){if(!supabaseClient)return showAuthMessage('Supabase не настроен.');showAuthMessage('Переходим к Google…');const {error}=await supabaseClient.auth.signInWithOAuth({provider:'google',options:{redirectTo:location.href}});if(error)showAuthMessage(error.message)}
+
+async function resetPassword(){if(!supabaseClient)return showAuthMessage('Supabase не настроен.');const email=document.getElementById('email').value.trim();if(!email)return showAuthMessage('Сначала введите email.');const {error}=await supabaseClient.auth.resetPasswordForEmail(email,{redirectTo:location.href});showAuthMessage(error?error.message:'Ссылка отправлена, если адрес зарегистрирован.')}
+
+async function signOut(){if(!supabaseClient)return;const {error}=await supabaseClient.auth.signOut();if(error)showAuthMessage(error.message);else showAuthMessage('Вы вышли из аккаунта.')}
+
+document.getElementById('signUpBtn').addEventListener('click',signUp);document.getElementById('signInBtn').addEventListener('click',signIn);document.getElementById('resetBtn').addEventListener('click',resetPassword);document.getElementById('googleBtn').addEventListener('click',signInWithGoogle);document.getElementById('signOutBtn').addEventListener('click',signOut);
+
+function updateAccount(user){currentUser=user||null;const label=document.getElementById('signedLabel'),btn=document.getElementById('authButton'),hint=document.getElementById('accountHint'),name=document.getElementById('profileName');if(user){label.style.display='inline';label.textContent=user.email;btn.textContent='ACCOUNT';hint.textContent='Signed in as '+user.email;name.textContent=(user.user_metadata?.display_name||user.email.split('@')[0]).slice(0,22).toUpperCase();document.getElementById('signOutBtn').style.display='inline-block'}else{label.style.display='none';btn.textContent='◉ Sign In / Join';hint.textContent='Sign in to identify your account.';name.textContent='AFTER_USER';document.getElementById('signOutBtn').style.display='none'}}
+
+if(configReady()){supabaseClient=window.supabase.createClient(SUPABASE_URL,SUPABASE_PUBLISHABLE_KEY);supabaseClient.auth.getSession().then(({data})=>updateAccount(data.session?.user||null));supabaseClient.auth.onAuthStateChange((_event,session)=>updateAccount(session?.user||null))}else document.getElementById('accountHint').textContent='Auth integration needs Supabase URL and publishable key.';
+
+let total=2450;const done=new Set();document.querySelectorAll('.check').forEach(c=>c.addEventListener('change',()=>{let n=Number(c.dataset.xp);if(c.checked&&!done.has(c)){total+=n;done.add(c);toast('+'+n+' XP earned. Keep going!')}else if(!c.checked&&done.has(c)){total-=n;done.delete(c)}document.querySelector('#xp').textContent=total.toLocaleString('en-US');document.querySelector('#xpbar').style.width=Math.min(100,total/50)+'%'}));
+
 function toast(msg){let t=document.querySelector('#toast');t.textContent=msg;t.style.display='block';clearTimeout(window.tt);window.tt=setTimeout(()=>t.style.display='none',2600)}
-</script></body></html>
+
+</script>
+
+</body>
+
+</html>
